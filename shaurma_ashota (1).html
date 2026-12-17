@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Шаурма Ашота — сочная шаурма, свежие ингредиенты и соусы собственного приготовления.">
+<title>Шаурма Ашота — горячо, сочно, по-домашнему</title>
+<style>
+:root{--ink:#211b16;--paper:#fff9ef;--orange:#f36b21;--yellow:#ffc857;--muted:#766b60;--green:#536b42}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#fff9efed;backdrop-filter:blur(12px);border-bottom:1px solid #eadfce}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:950;font-size:19px;letter-spacing:-.7px}.brand-mark{width:42px;height:42px;border-radius:14px;background:var(--orange);display:grid;place-items:center;color:white;font-size:24px;transform:rotate(-5deg)}
+nav{display:flex;gap:28px;color:#62584f;font-size:14px;font-weight:700}.nav-cta,.btn{border:0;border-radius:999px;background:var(--ink);color:white;padding:13px 20px;font-weight:800;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:var(--orange)}
+.hero{padding:70px 0 76px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:40px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffedcf;color:#8a461d;padding:9px 14px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+h1{font-size:clamp(48px,6.6vw,82px);line-height:.98;letter-spacing:-5px;margin:22px 0 20px;max-width:620px}h1 span{color:var(--orange)}.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:480px;margin:0 0 28px}.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.btn{background:var(--orange);padding:16px 24px;font-size:15px}.small-note{font-size:13px;color:var(--muted);font-weight:700}.hero-art{position:relative;min-height:440px;display:grid;place-items:center}.sun{position:absolute;width:380px;height:380px;border-radius:50%;background:var(--yellow);right:7%;top:6%}.food{position:relative;z-index:1;font-size:250px;filter:drop-shadow(0 28px 18px #7b431c38);transform:rotate(-13deg)}.sticker{position:absolute;z-index:2;background:white;border:2px solid var(--ink);border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-size:13px;font-weight:950;line-height:1.15;right:2%;bottom:8%;transform:rotate(12deg);box-shadow:5px 6px 0 var(--ink)}
+.ticker{background:var(--ink);color:white;padding:15px 0;overflow:hidden;white-space:nowrap;font-size:13px;font-weight:900;letter-spacing:2px}.ticker span{color:var(--yellow);padding:0 22px}
+section{padding:78px 0}.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}.kicker{color:var(--orange);font-size:12px;font-weight:950;letter-spacing:2px;text-transform:uppercase}h2{font-size:clamp(34px,4vw,48px);letter-spacing:-2px;margin:9px 0 0}.section-top p{color:var(--muted);max-width:360px;line-height:1.55;margin:0}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.item{background:white;border:1px solid #eee3d5;border-radius:24px;padding:18px;transition:.2s}.item:hover{transform:translateY(-5px);box-shadow:0 16px 35px #4d321514}.item-art{height:190px;border-radius:17px;background:#fff0d9;display:grid;place-items:center;font-size:112px;position:relative;overflow:hidden}.item:nth-child(2) .item-art{background:#e8eddb}.item:nth-child(3) .item-art{background:#f8e4d7}.tag{position:absolute;left:12px;top:12px;background:white;border-radius:99px;padding:7px 10px;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.7px}.item h3{font-size:21px;margin:18px 0 7px}.item p{color:var(--muted);font-size:14px;line-height:1.5;min-height:42px;margin:0}.item-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:18px}.price{font-size:22px;font-weight:950}.add{width:42px;height:42px;border:0;border-radius:50%;background:var(--orange);color:white;font-size:24px;cursor:pointer}.add:hover{background:var(--ink)}
+.about{background:#f4eadb}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-art{min-height:340px;border-radius:28px;background:var(--green);display:grid;place-items:center;font-size:150px;position:relative;overflow:hidden}.about-art:after{content:"С 2012";position:absolute;bottom:22px;right:24px;color:#fff;font-size:13px;font-weight:900;letter-spacing:2px}.about-copy p{color:var(--muted);line-height:1.75}.perks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:25px}.perk{font-weight:800;font-size:14px}.perk b{display:block;color:var(--orange);font-size:23px;margin-bottom:4px}
+.order{background:var(--orange);color:white}.order-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.order h2{font-size:clamp(38px,5vw,58px)}.order p{color:#ffe5d4;line-height:1.65;max-width:440px}.order-form{background:white;color:var(--ink);padding:25px;border-radius:24px;display:grid;gap:12px}.order-form input,.order-form select{width:100%;padding:15px;border:1px solid #e8dfd5;border-radius:12px;font:inherit;outline:none}.order-form input:focus,.order-form select:focus{border-color:var(--orange)}.order-form button{width:100%;padding:16px;border:0;border-radius:12px;background:var(--ink);color:white;font-weight:900;font-size:15px;cursor:pointer}.form-note{font-size:12px;color:var(--muted);text-align:center}
+footer{padding:30px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 20px;border-radius:99px;font-weight:800;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid,.about-grid,.order-grid{grid-template-columns:1fr}.hero-art{min-height:300px;grid-row:1}.sun{width:270px;height:270px}.food{font-size:190px}.sticker{width:88px;height:88px;font-size:11px}.hero-copy{grid-row:2}h1{letter-spacing:-3px}.section-top{display:block}.section-top p{margin-top:12px}.menu-grid{grid-template-columns:1fr}.item-art{height:210px}.about-art{min-height:260px}.order-grid{gap:25px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="brand-mark">Ш</span> ШАУРМА АШОТА</a>
+<nav><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#order">Заказать</a></nav>
+<a class="nav-cta" href="#order">Заказать сейчас ↗</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy"><div class="eyebrow">Горячая. Сочная. Настоящая.</div>
+<h1>Тут шаурма — <span>это любовь.</span></h1>
+<p>Много мяса, свежие овощи, фирменный соус и хрустящий лаваш. Ашот знает толк в хорошей шаурме!</p>
+<div class="hero-actions"><a class="btn" href="#menu">Смотреть меню →</a><span class="small-note">♡ Сделано с душой и чесночным соусом</span></div></div>
+<div class="hero-art"><div class="sun"></div><div class="food">🌯</div><div class="sticker">СОЧНО<br>НА<br>100%</div></div>
+</div></section>
+<div class="ticker">СВЕЖИЕ ПРОДУКТЫ <span>✦</span> СОУСЫ СОБСТВЕННОГО ПРИГОТОВЛЕНИЯ <span>✦</span> ЩЕДРАЯ НАЧИНКА <span>✦</span> АШОТ ОДОБРЯЕТ <span>✦</span></div>
+<section id="menu"><div class="wrap">
+<div class="section-top"><div><div class="kicker">Меню от Ашота</div><h2>Выбирай свою ❤️</h2></div><p>Каждую шаурму готовим после заказа. Никаких секретов — только хорошие продукты.</p></div>
+<div class="menu-grid">
+<article class="item"><div class="item-art"><span class="tag">Хит продаж</span>🌯</div><h3>Классическая</h3><p>Сочная курочка, томаты, огурцы, капуста и фирменный белый соус.</p><div class="item-bottom"><span class="price">299 ₽</span><button class="add" data-item="Классическая">+</button></div></article>
+<article class="item"><div class="item-art"><span class="tag">Погорячее</span>🌯</div><h3>Острая от Ашота</h3><p>Всё как надо, плюс пикантный соус с перчинкой. Для смелых!</p><div class="item-bottom"><span class="price">329 ₽</span><button class="add" data-item="Острая от Ашота">+</button></div></article>
+<article class="item"><div class="item-art"><span class="tag">Побольше мяса</span>🌯</div><h3>Двойная</h3><p>Двойная порция мяса, много овощей и щедрая ложка соуса.</p><div class="item-bottom"><span class="price">399 ₽</span><button class="add" data-item="Двойная">+</button></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-art">👨🏻‍🍳</div><div class="about-copy"><div class="kicker">Немного о нас</div><h2>Ашот плохого не посоветует.</h2><p>Мы верим, что хорошая шаурма начинается с простых вещей: свежих продуктов, щедрой начинки и человека, который готовит с душой. Поэтому у нас всё по-честному — от первого кусочка до последнего.</p><div class="perks"><div class="perk"><b>100%</b>Свежие ингредиенты</div><div class="perk"><b>0%</b>Компромиссов со вкусом</div><div class="perk"><b>♥</b>Готовим при вас</div><div class="perk"><b>🔥</b>Всегда горячая</div></div></div></div></section>
+<section class="order" id="order"><div class="wrap order-grid"><div><div class="kicker" style="color:#ffe0a6">Не откладывай вкусное</div><h2>Шаурма сама себя не съест!</h2><p>Оставь заявку — и мы свяжемся с тобой, чтобы подтвердить заказ. Пока это демо-сайт: подключи сюда свой телефон или мессенджер для приёма заказов.</p></div>
+<form class="order-form" id="orderForm"><input name="name" placeholder="Как тебя зовут?" required><input name="phone" type="tel" placeholder="Номер телефона" required><select name="food"><option value="">Что будем готовить?</option><option>Классическая</option><option>Острая от Ашота</option><option>Двойная</option></select><button type="submit">Отправить заявку →</button><div class="form-note">Нажимая кнопку, ты соглашаешься на обратный звонок.</div></form></div></section>
+</main>
+<footer><div class="wrap footer-row"><a class="brand" href="#"><span class="brand-mark">Ш</span> ШАУРМА АШОТА</a><span>© 2026 · Вкусно, сочно, по-братски.</span><span>Ежедневно · 10:00–22:00</span></div></footer>
+<div class="toast" id="toast">Добавлено! Ашот уже разогревает гриль 🔥</div>
+<script>
+const toast=document.getElementById('toast');let timer;
+function showToast(message){toast.textContent=message;toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),2600)}
+document.querySelectorAll('.add').forEach(button=>button.addEventListener('click',()=>{const select=document.querySelector('select[name="food"]');select.value=button.dataset.item;showToast(button.dataset.item+' — отличный выбор!');document.querySelector('#order').scrollIntoView({behavior:'smooth'})}));
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.target);if(!data.get('food')){showToast('Выбери шаурму в меню 🙂');return}showToast('Спасибо, '+data.get('name')+'! Это демо — подключи обработчик заявок.');e.target.reset()});
+</script>
+</body></html>
